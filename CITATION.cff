@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Time-Zero OS-RP Index-4 D_4 Block-Spin RG, Zero-Cubic K_4 BCH & Pure Double-Trace V_ext Anatomy, Universal O'Neill-Faddeev-Popov Gauge-Orbit Curvature, and Multiscale Rescaled CS-RG Continuum Convergence"
+message: "If you use this code, Lean 4 proofs, or exact certificates, please cite this repository."
+type: software
+authors:
+  - family-names: Eriksson
+    given-names: Lluis
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/lluiseriksson/ym-d4-os-oneill-vext-multiscale"
